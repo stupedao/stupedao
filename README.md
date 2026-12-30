@@ -12,7 +12,7 @@
 
 ## About me
 
-I Love to eat vadapav
+I Love to eat Vadapav
 
 
 ## 🛠️ Tech stack
