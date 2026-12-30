@@ -14,7 +14,6 @@
 
 I Love to eat vadapav
 
-I enjoy creating clean, efficient, and reliable systems that help server owners and communities run smoother.
 
 ## 🛠️ Tech stack
 
@@ -26,10 +25,8 @@ I enjoy creating clean, efficient, and reliable systems that help server owners 
 
 ### Working with
 - Spigot / Paper APIs
-- Bukkit plugin architecture
 - Server-side optimization
 - Database and persistence layers
-- Authentication & license gating
 
 ## 🔥 Current focus
 
