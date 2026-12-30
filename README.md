@@ -12,11 +12,7 @@
 
 ## About me
 
-I build tools and systems for Minecraft servers, with a focus on:
-- Spigot/Paper plugin development
-- Performance optimization
-- Anti-cheat and exploit prevention
-- License validation and server protection
+I Love to eat vadapav
 
 I enjoy creating clean, efficient, and reliable systems that help server owners and communities run smoother.
 
@@ -37,10 +33,8 @@ I enjoy creating clean, efficient, and reliable systems that help server owners 
 
 ## 🔥 Current focus
 
-- Building practical Minecraft server tools
 - Improving performance and stability
 - Preventing exploit abuse and unauthorized access
-- Designing stronger license/protection systems
 
 
 ## 📊 GitHub Stats
