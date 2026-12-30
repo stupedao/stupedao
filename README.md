@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D1FF&center=true&vCenter=true&width=500&lines=Minecraft+Plugins;Optimizations;Anti-Exploit;" alt="Typing SVG" />
 </p>
 
-**Minecraft plugins · optimization · Anti-exploit systems**
+**I can do Minecraft plugins · optimization · Anti-exploit**
 
 </div>
 
