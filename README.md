@@ -35,11 +35,12 @@ I Love to eat Vadapav
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=stupedao&show_icons=true&theme=radical&hide_border=true&count_private=true" height="180" />
+<img src="https://github-stats-extended.vercel.app/api?username=stupedao&show_icons=true&theme=radical&hide_border=true&count_private=true" height="180" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stupedao&layout=compact&theme=radical&hide_border=true" height="180" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=stupedao&layout=compact&theme=radical&hide_border=true" height="180" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com/?user=stupedao&theme=radical&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=stupedao&theme=radical&hide_border=true" alt="GitHub Streak" />
+
 </div>
 
 
