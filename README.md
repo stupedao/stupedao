@@ -39,8 +39,7 @@ I Love to eat Vadapav
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stupedao&layout=compact&theme=radical&hide_border=true" height="180" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=stupedao&theme=radical&hide_border=true" />
-
+<img src="https://streak-stats.demolab.com/?user=stupedao&theme=radical&hide_border=true" />
 </div>
 
 
